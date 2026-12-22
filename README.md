@@ -6,6 +6,8 @@ Mixting is a real-time visual effect mixer that runs in your browser. Drop in an
 
 Try it here: **[mix.space.fast](https://mix.space.fast/)**
 
+[![The Mixting studio with the VHS Dream preset applied to the demo image](studio.jpg)](https://mix.space.fast/studio)
+
 It's free. There's no account and no watermark, and your files never leave your device.
 
 ## What you can do with it
