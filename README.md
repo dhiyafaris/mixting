@@ -28,21 +28,23 @@ It's free. There's no account and no watermark, and your files never leave your 
 
 ## The effects
 
-| Category | Count | What's in it |
-| --- | --- | --- |
-| Distort | 24 | Bulge, fisheye, twirl, kaleidoscope, little planet, liquid, shatter |
-| Glitch | 15 | Datamosh, pixel sort, RGB split, VHS, JPEG crush, signal tear |
-| Color | 23 | Duotone, gradient map, thermal, night vision, bleach bypass, curves |
-| Stylize | 18 | ASCII, halftone, dither, pencil sketch, oil paint, low poly, toy bricks |
-| Texture | 9 | Film grain, CRT monitor, dust and scratches, TV static, halation |
-| Blur & Sharpen | 13 | Motion blur, zoom blur, tilt-shift, bokeh, bloom, frosted glass |
-| Time & Motion | 8 | Strobe, feedback trails, RGB echo, slit scan, stutter |
-| Audio | 8 | Spectrum bars, waveform, beat pulse, bass wobble, sound rings |
-| Dream | 7 | Dream warp, infinite zoom, fractal fold, acid melt, spiral droste |
-| Overlay | 12 | Text, vignette, light leak, letterbox, lens flare, sparkles |
-| Print | 10 | Risograph, cyanotype, engraving, stippling, lino cut, photocopy |
+All 147, by category:
 
-The full list is on the [effects page](https://mix.space.fast/effects), and the presets are on the [presets page](https://mix.space.fast/presets).
+| Category | Count | Effects |
+| --- | --- | --- |
+| Distort | 24 | Bulge, Fisheye, Twirl, Wave, Ripple, Push, Liquid, Transform, Camera Shake, Kaleidoscope, Mirror, Little Planet, Polar Unwrap, Tile, Tunnel, Glass, Jelly Wobble, Displacement Map, Fluted Glass, Stained Glass, Shatter, Glass Orb, Shear, Zigzag |
+| Glitch | 15 | RGB Split, Pixel Sort, Datamosh, Slice Shift, Block Glitch, VHS, JPEG Crush, Bitcrush, Signal Tear, Channel Shuffle, Interlace, Pixel Melt, Pixel Stretch, Corrupt, Tile Scramble |
+| Color | 23 | Color Correction, Hue Shift, Levels, Lift / Gamma / Gain, Bleach Bypass, Duotone, Gradient Map, Posterize, Invert, Threshold, Solarize, Thermal, Night Vision, Film Look, Channel Mixer, Color Isolate, Psychedelic Hue, Monochrome, Split Tone, False Color, Color Grade, Curves, Shadows / Highlights |
+| Stylize | 18 | ASCII, Halftone, Dither, Pixelate, Hex Mosaic, Crystallize, Edge Detect, Emboss, Pencil Sketch, Oil Paint, Crosshatch, Toon, Neon Edges, Scan Lines 3D, LED Matrix, Low Poly, Toy Bricks, Anaglyph 3D |
+| Texture | 9 | Film Grain, Digital Noise, Scanlines, CRT Monitor, Dust & Scratches, Paper, TV Static, Grit, Halation |
+| Blur & Sharpen | 13 | Blur, Motion Blur, Zoom Blur, Spin Blur, Tilt-Shift, Bokeh, Sharpen, Bloom, Soft Glow, Frosted Glass, Pixel Smear, Unsharp Mask, Median |
+| Time & Motion | 8 | Strobe, Feedback Trails, RGB Echo, Slit Scan, Time Warp Scan, Stutter, Flicker, Pulse Zoom |
+| Audio | 8 | Spectrum Bars, Waveform, Circle Spectrum, Beat Pulse, Bass Wobble, Audio Glitch, Audio Color, Sound Rings |
+| Dream | 7 | Dream Flow, Dream Warp, Infinite Zoom, Fractal Fold, Acid Melt, Hallucinate, Spiral Droste |
+| Overlay | 12 | Text, Vignette, Light Leak, Gradient Overlay, Color Fill, Frame, Letterbox, Grid Lines, Sparkles, Lens Flare, Prism Rays, Machine Vision |
+| Print | 10 | Error Diffusion, Thermal Printer, Risograph, Cyanotype, Engraving, Stippling, Lino Cut, Mezzotint, Photocopy, Pop Grid |
+
+You can browse them all on the [effects page](https://mix.space.fast/effects), and the presets are on the [presets page](https://mix.space.fast/presets).
 
 ## Privacy
 
