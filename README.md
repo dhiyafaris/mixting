@@ -12,8 +12,9 @@ It's free. There's no account and no watermark, and your files never leave your 
 
 ## What you can do with it
 
-- **Stack effects.** There are 159 of them and no limit on how many you layer. Drag to reorder, and blend layers with 11 blend modes.
-- **Mix photos together.** Add up to three extra photos next to your main one and blend, split, mask or morph between them. Photo Collage takes up to nine.
+- **Stack effects.** There are 162 of them and no limit on how many you layer. Drag to reorder, and blend layers with 11 blend modes.
+- **Mix photos together.** Add up to three extra photos next to your main one and blend, split, mask or morph between them. Photo Collage takes up to nine. Cut Out lifts a person, animal or object out of a photo, and Face Morph turns one face into another.
+- **Combine photos.** Turn up to 12 photos into one focus stack or one panorama, then use it as your picture.
 - **See changes right away.** Every effect runs on your graphics card, so a slider move shows up as you drag it. It works on phones too.
 - **Make it move.** Any slider can follow a wave, a bit of chaos, or the kick drum of a track you load.
 - **Start from a preset.** One tap gets you looks like VHS Dream, Pixel Melt, Synthwave, Newsprint, Comic Book or Infinite Tunnel, and you can tweak from there.
@@ -29,7 +30,7 @@ It's free. There's no account and no watermark, and your files never leave your 
 
 ## The effects
 
-All 159, by category:
+All 162, by category:
 
 | Category | Count | Effects |
 | --- | --- | --- |
@@ -44,7 +45,7 @@ All 159, by category:
 | Dream | 7 | Dream Flow, Dream Warp, Infinite Zoom, Fractal Fold, Acid Melt, Hallucinate, Spiral Droste |
 | Overlay | 12 | Text, Vignette, Light Leak, Gradient Overlay, Color Fill, Frame, Letterbox, Grid Lines, Sparkles, Lens Flare, Prism Rays, Machine Vision |
 | Print | 10 | Error Diffusion, Thermal Printer, Risograph, Cyanotype, Engraving, Stippling, Lino Cut, Mezzotint, Photocopy, Pop Grid |
-| Mix | 12 | Composite, Photo Collage, Double Exposure, Mask Reveal, Color Steal, Split Screen, Slice Weave, Checker Mix, RGB Triple, Pixel Bleed, Cross Morph, Morph Loop |
+| Mix | 15 | Composite, Cut Out, Photo Collage, Double Exposure, Mask Reveal, Color Steal, Split Screen, Slice Weave, Checker Mix, RGB Triple, Pixel Bleed, Cross Morph, Face Morph, Morph Loop, Wipe |
 
 You can browse them all on the [effects page](https://mix.space.fast/effects), and the presets are on the [presets page](https://mix.space.fast/presets).
 
